@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Rosanes - Portfolio</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="Css/style.css">
+        <link rel="stylesheet" href="Css/socials.css">
+                <link rel="stylesheet" href="Css/modal.css">
+                  <link rel="stylesheet" href="Css/certificate.css">
+                  <link rel="stylesheet" href="Css/email_popup.css">
+
+
+</head>
+<body>
+   <div class="container">
+    <div class="profile-header">
+        <img src="pictures/Gemini_Generated_Image_3a5bcx3a5bcx3a5b-min (1).png" 
+             class="img-thumbnail" 
+             alt="David Rosanes"
+             id="myImage"
+             style="cursor: pointer;">
+            <div class="profile-info">
+                <h4>David Rosanes</h4>
+                <div class="location">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    <span>Alfonso Cavite, Philippines</span>
+                        <div class="tags">
+                            <b>
+            <span class="tag">Full-stack Web Developer \  Content Creator</span>
+                            </b>
+        </div>  
+                    
+                </div>
+            </div>
+        </div>
+<div id="imageModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="magnifiedImage">
+</div>
+
+        
+          <!-- Dark Mode Toggle Button -->
+<div class="theme-toggle">
+    <button class="theme-btn" onclick="toggleDarkMode()" id="themeBtn">
+        <i class="fa fa-moon-o" aria-hidden="true"></i>
+        <span id="themeText">Dark Mode</span>
+    </button>
+</div>
+        
+        
+  
+      <div class="actions">
+    <div class="dropdown">
+        <a href="#" class="action-link">
+<i class="fa fa-phone-square"></i>
+            Contact No.
+        </a>
+
+        <div class="dropdown-content">
+            +63 912 345 6789
+        </div>
+    </div>
+         <!-- Email Link Trigger -->
+<a href="#" id="openFormLink" class="action-link">
+    <i class="fa fa-envelope" aria-hidden="true"></i>
+    Get in touch
+</a>
+
+<!-- Popup Modal -->
+<div id="contactModal" class="modal">
+    <div id="contactFormContainer" class="modal-content">
+        <!-- Close Button -->
+        <span id="closeFormBtn">&times;</span>
+
+        <!-- Your Form - Working with EmailJS -->
+        <form id="contact-form">
+            <!-- Sender's email - user types here -->
+            <input type="email" name="email" placeholder="Enter Your Email" required>
+            
+            <!-- Your email - readonly, visible so user knows where it's going -->
+            <input type="email" name="email" value="rosanesdavid88@gmail.com" placeholder="Enter Your Email" required readonly>
+            
+            <textarea name="message" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+<!-- Popup Script -->
+<script>
+const openLink = document.getElementById('openFormLink');
+const modal = document.getElementById('contactModal');
+const closeBtn = document.getElementById('closeFormBtn');
+
+openLink.addEventListener('click', function(e){
+    e.preventDefault(); // prevent default link
+    modal.style.display = 'flex';
+});
+
+closeBtn.addEventListener('click', function(){
+    modal.style.display = 'none';
+});
+
+// Close modal if clicking outside the form
+window.addEventListener('click', function(e){
+    if(e.target == modal){
+        modal.style.display = 'none';
+    }
+});
+</script>
+           <div class="social-container">
+           <button id="socialToggle">
+<i class="fa fa-facebook" aria-hidden="true"></i>    Socials
+</button>
+    <div class="social-icons">
+        <a href="#"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg"></a>
+        <a href="https://github.com/davidjr7"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg"></a>
+        <a href="https://www.linkedin.com/in/david-rosanes-2869593b6/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg"></a>
+    </div>
+</div>
+        </div>
+
+        <hr>
+        
+        <div class="section">
+            <h2>About</h2>
+            <section class="about-me" style=" font-size: 0.95rem; color: #141414; line-height: 1.5;">
+                <p style="margin-bottom: 1em; font-weight: 500;">
+                    I'm <strong>David Rosanes</strong>, a 4th-year Bachelor of Information Technology student with a passion for <strong>web development</strong> and <strong>full-stack programming</strong>. I work with <strong>JavaScript, Python, PHP, and React</strong>, building modern web applications, mobile apps, and intelligent systems.
+                </p>
+                <p style="margin-bottom: 1em; font-weight: 500;">
+                    At <strong>Gourmet Farms Philippines</strong>, I'm not just a developer — I'm also a <strong>technical and dot specialist</strong>. I handle everything from troubleshooting network issues, climbing poles to splice fiber, fixing internet problems in different departments, and providing hands-on solutions for employees. I designed and developed an advanced <strong>Ticketing System</strong> that includes <strong>AI-powered assistance</strong>, real-time communication (voice, video, messaging), ticket transfers, and report exports as PDF or Excel. To make the system more engaging, I also created a <strong>simulation-style game environment</strong> where tech support staff can walk around virtual departments and collaborate while working.
+                </p>
+                <p style="font-weight: 500;">
+                    I also explore <strong>artificial intelligence</strong> to create smarter systems. My work includes developing <strong>AI-powered solutions</strong> and automation tools that optimize workflows and improve user experiences. Combining my <strong>full-stack development skills</strong>, real-world dot experience, and AI integration, I build solutions that are practical, efficient, and enjoyable for both users and teams.
+                </p>
+            </section>
+        </div>
+<hr>
+        <!-- Main Two Column Layout -->
+        <div class="two-column-layout">
+            <!-- LEFT COLUMN -->
+            <div class="left-col">
+                <!-- Tech Stacks Section -->
+                <div class="section tech-section">
+                    <h2> Tech Stacks</h2>
+                    <!-- Frontend Skills -->
+<div style="margin: 15px 0;">
+    <p style="font-weight: 600; margin-bottom: 8px;">Frontend</p>
+    <div class="skill-chips">
+        <span class="skill-chip">CSS</span>
+        <span class="skill-chip">JavaScript</span>
+        <span class="skill-chip">React</span>
+        <span class="skill-chip">Bootstrap</span>
+        <span class="skill-chip">Tailwind CSS</span>
+        <span class="skill-chip">jQuery</span>
+        <span class="skill-chip">Figma</span>
+    </div>
+</div>
+
+<!-- Backend Skills -->
+<div style="margin: 15px 0;">
+    <p style="font-weight: 600; margin-bottom: 8px;">Backend</p>
+    <div class="skill-chips">
+        <span class="skill-chip">PHP</span>
+        <span class="skill-chip">Node.js</span>
+        <span class="skill-chip">Python</span>
+        <span class="skill-chip">Java</span>
+        <span class="skill-chip">Express.js</span>
+        <span class="skill-chip">WebSockets</span>
+        <span class="skill-chip">REST API</span>
+        <span class="skill-chip">PHPMailer</span>
+        <span class="skill-chip">SMTP</span>
+        <span class="skill-chip">EmailJs</span>
+    </div>
+</div>
+
+<!-- Database Tools -->
+<div style="margin: 15px 0;">
+    <p style="font-weight: 600; margin-bottom: 8px;">Database Tools</p>
+    <div class="skill-chips">
+        <span class="skill-chip">MySQL</span>
+        <span class="skill-chip">Redis</span>
+        <span class="skill-chip">XAMPP</span>
+        <span class="skill-chip">Laragon</span>
+        <span class="skill-chip">HeidiSQL</span>
+    </div>
+</div>
+
+<!-- Security / Authentication -->
+<div style="margin: 15px 0;">
+    <p style="font-weight: 600; margin-bottom: 8px;">Security & Authentication</p>
+    <div class="skill-chips">
+        <span class="skill-chip">Hashed Passwords (SHA / bcrypt)</span>
+        <span class="skill-chip">JWT / Session Tokens</span>
+        <span class="skill-chip">TLS / SSL (HTTPS)</span>
+    </div>
+</div>
+
+<!-- Deployment / Server -->
+<div style="margin: 15px 0;">
+    <p style="font-weight: 600; margin-bottom: 8px;">Deployment / Server</p>
+    <div class="skill-chips">
+        <span class="skill-chip">On-Premises / Company Server</span>
+        <span class="skill-chip">VPS / Cloud Server</span>
+        <span class="skill-chip">AWS / DigitalOcean / Azure</span>
+        <span class="skill-chip">CI/CD Pipelines</span>
+        <span class="skill-chip">Docker / Containers</span>
+    </div>
+</div>
+
+<!-- Hidden Tech Stacks (Initially Hidden) -->
+<div id="hiddenTech" class="hidden-tech">
+
+    <!-- Networking Skills -->
+    <div style="margin: 15px 0;">
+        <p style="font-weight: 600; margin-bottom: 8px;">Networking</p>
+        <div class="skill-chips">
+            <span class="skill-chip">Cisco Packet Tracer</span>
+            <span class="skill-chip">Wireshark</span>
+            <span class="skill-chip">IP Config / Netsh</span>
+            <span class="skill-chip">Router & Switch Config</span>
+            <span class="skill-chip">Network Security</span>
+            <span class="skill-chip">Ping / Traceroute</span>
+            <span class="skill-chip">Netstat</span>
+            <span class="skill-chip">TeamViewer / AnyDesk</span>
+        </div>
+    </div>
+
+    <!-- Field Technician / Network Technician -->
+    <div style="margin: 15px 0;">
+        <p style="font-weight: 600; margin-bottom: 8px;">Field Technician / Network Technician</p>
+        <div class="skill-chips">
+            <span class="skill-chip">Fiber Fault Tracing</span>
+            <span class="skill-chip">Visual Fault Locator</span>
+            <span class="skill-chip">Fusion Splicer</span>
+            <span class="skill-chip">Mechanical Splice Kit</span>
+            <span class="skill-chip">Cable Tester</span>
+            <span class="skill-chip">Crimping Tools</span>
+            <span class="skill-chip">OS Installation</span>
+            <span class="skill-chip">VMware / VirtualBox</span>
+            <span class="skill-chip">Backup & Recovery</span>
+            <span class="skill-chip">Ladders / Climbing Gear</span>
+            <span class="skill-chip">Electrical Safety PPE</span>
+            <span class="skill-chip">Portable Power Supply</span>
+        </div>
+    </div>
+
+    <!-- AI & Tools -->
+    <div style="margin: 15px 0;">
+        <p style="font-weight: 600; margin-bottom: 8px;">AI & Tools</p>
+        <div class="skill-chips">
+            <span class="skill-chip">Machine Learning</span>
+            <span class="skill-chip">TensorFlow</span>
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">Docker</span>
+        </div>
+    </div>
+
+</div>
+                    
+                    <!-- View More Button -->
+                    <div class="view-more-container">
+                        <button class="view-more-btn" onclick="toggleTechStacks()" id="viewMoreBtn">
+                            <span>View More Tech Stacks</span> <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+                <hr>
+                
+                <!-- Experience Section -->
+                <div class="section">
+                    <h2> Experience</h2>
+                    
+                    <!-- Timeline -->
+                    <div class="timeline">
+                        <!-- Gourmet Farms Experience -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Full Stack Web Developer</h3>
+                                <p class="company">Gourmet Farms Philippines</p>
+                                <p class="date">2026 - Present</p>
+                                
+                                
+                                <ul class="achievement-list">
+                                    <li>Developed More Advance Ticketing System that help employees accross multiple departments of gourmet farms phippines</li>
+                                    <li>Why it is called Advance because it has bot that will guide employees on how to create to ticket and sometimes you can ask bot for your current problem and the bot will fetch the soltion made by our admin to you</li>
+                                    <li>It also has a multiple features you can also make chat,calls and video calls for fast resolution tickets</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- IT Technical field -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>IT Technical Field</h3>
+                                <p class="company">Gourmet Farms Philippines</p>
+                                <p class="date">2026 - Febuary</p>                            
+                                
+                               <ul class="achievement-list">
+    <li>Resolved technical issues across multiple departments, improving operational efficiency</li>
+    <li>Diagnosed and resolved internet connectivity and network problems</li>
+    <li>Installed, configured, and maintained fiber optic networks, including splicing and placement</li>
+    <li>Implemented IT solutions to optimize workflows and support end-users</li>
+    <li>Managed and maintained network infrastructure and related hardware</li>
+</ul>
+                            </div>
+                        </div>
+                        <!-- IT Support -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>IT Support</h3>
+                                <p class="company">Gourmet Farms Philippines</p>
+                                <p class="date">2026 - January</p>                            
+                                
+                              <ul class="achievement-list">
+    <li>Installed, configured, and maintained computers, printers, and other IT hardware</li>
+    <li>Diagnosed and resolved software, network, and system issues for users</li>
+    <li>Managed user accounts, permissions, and IT access across platforms</li>
+    <li>Performed regular backups, updates, and security patch installations</li>
+    <li>Provided on-site and remote technical support to staff and clients</li>
+</ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+               
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="right-col">
+                <div class="section">
+                    <h2><i  aria-hidden="true"></i> Current Project</h2>
+                    <h2>
+<a href="project.html" style="float: right; font-size: 0.70rem; color: #333; text-decoration: none;">
+  View All Projects →
+</a>
+  <div style="clear: both;"></div> 
+</h2>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Advance Ticketing System</h3>
+                        </div>
+                        <p class="project-desc">Advanced support system with Bot assistance, real-time communication (voice/video/chat), and gamification environment with virtual departments.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Html</span>
+                            <span class="tech-tag">Css</span>
+                            <span class="tech-tag">Javascript</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">SQL</span>
+                              <span class="tech-tag">React</span>
+                             <span class="tech-tag">PHP Mailer</span>
+                            <span class="tech-tag">WebSocket</span>
+                            <span class="tech-tag">WebRTC</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+             
+    
+        
+         <!-- Education Section -->
+                <div class="section">
+                    <div class="education"><h2> Education</h2>
+                    <div class="edu-card">
+                        <div class="edu-icon">
+                            <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                        </div>
+                        <div class="edu-details">
+                            <h3>Bachelor of Information Technology</h3>
+                            <p class="school">Olivarez College Tagaytay</p>
+                            <p class="edu-date">2022 - 2026 (Expected)</p>
+                            <div class="gpa-badge">
+                                <span class="gpa-label">GPA:</span>
+                                <span class="gpa-value">1.75</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+      <!-- Your achievement cards -->
+    <div class="achievements">
+        <div class="achievements-header">
+            <h3>Achievements/Awards</h3>
+        </div>
+
+        <div class="achievement-card" 
+             data-images='["pictures/IMG_2001.jpg" , "pictures/IMG_1962.jpg"]'
+             onclick="openGallery(this)">
+            <strong>Academic Achiever </strong>
+            <p>2nd Year, First Semester</p>
+        </div>
+    </div>
+
+
+
+    <div class="achievement-card" 
+             data-images='["pictures/IMG_2072.jpg"]'
+             onclick="openGallery(this)">
+            <strong>Academic Achiever </strong>
+            <p>2nd Year, First Semester</p>
+        </div>
+
+  <div class="achievement-card" 
+             data-images='["#" , "#"]'
+             onclick="openGallery(this)">
+            <strong>Academic Achiever </strong>
+            <p>2nd Year, First Semester</p>
+        </div>
+</div>
+                  <hr>
+         <!-- Certificates Section -->
+       <div class="timeline certificate-container">
+    <div class="certificate">
+        <h2>Certificates</h2>
+         
+    <div class="certificate">
+        <div class="edu-details">
+            <h3>Best Use of Frameworks and Libraries in Web Programming</h3>
+            <p class="school">Olivarez College Tagaytay</p>
+            <p class="edu-date">November 23, 2024</p>
+        </div>
+         
+    <div class="certificate">
+        <div class="edu-details">
+            <h3>Best Use of Frameworks and Libraries in Web Programming</h3>
+            <p class="school">Olivarez College Tagaytay</p>
+            <p class="edu-date">November 23, 2024</p>
+        </div>
+        <div class="certificate">
+        <div class="edu-details">
+            <h3>Best Use of Frameworks and Libraries in Web Programming</h3>
+            <p class="school">Olivarez College Tagaytay</p>
+            <p class="edu-date">November 23, 2024</p>
+        </div>
+        <div class="certificate">
+        <div class="edu-details">
+            <h3>Best Use of Frameworks and Libraries in Web Programming</h3>
+            <p class="school">Olivarez College Tagaytay</p>
+            <p class="edu-date">November 23, 2024</p>
+        </div>
+    <hr>
+    <b>
+  <footer>
+    <p>© 2024 David Rosanes. All Rights Reserved.</p>
+</footer>
+</b>
+
+
+    <!--modal pop up ng picture-->
+        <script src="Js/modal.js"></script>
+    <!--Yung js/gallery.js para yan sa pop magnefic ng achievements-->
+    <script src="Js/gallery.js"></script>
+    <!--Darkmode-->
+    <script src="Js/darkmode.js"></script>
+    <!--socials transition js-->
+        <script src="Js/socials_transition.js"></script>
+<script src="Js/index.js"></script>
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="Js/email.js"></script>
+</body>
+</html>

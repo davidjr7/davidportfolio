@@ -1,0 +1,155 @@
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 135px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;    
+}
+
+.close:hover {
+    color: #bbb;
+}
+
+.profile-header img {
+    cursor: pointer;
+}
+
+#magnifiedImage {
+    transition: opacity 0.8s ease-in-out, transform 0.3s ease-in-out;
+    opacity: 1;
+}
+
+.modal {
+    transition: background-color 0.8s ease;
+}
+
+/* Optional: Add fade-in animation class */
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.image-enter {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+.image-enter-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Responsive styles for small screens */
+@media screen and (max-width: 768px) {
+    .modal {
+        padding-top: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .modal-content {
+        max-width: 70%; /* Smaller box */
+        max-height: 70%; /* Smaller box */
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+    }
+    
+    .close {
+        right: 20px;
+        top: 10px;
+        font-size: 35px;
+        padding: 5px 10px;
+        border-radius: 50px;
+        z-index: 1001;
+    }
+    
+    #magnifiedImage {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+/* Extra small screens */
+@media screen and (max-width: 480px) {
+    .modal {
+        padding-top: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .modal-content {
+        max-width: 60%; /* Even smaller box for mobile */
+        max-height: 60%;
+    }
+    
+    .close {
+        right: 10px;
+        font-size: 30px;
+        padding: 3px 8px;
+    }
+    
+    #magnifiedImage {
+        max-height: 100%;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+/* Landscape mode for small screens */
+@media screen and (max-width: 768px) and (orientation: landscape) {
+    .modal-content {
+        max-width: 50%; /* Smaller in landscape */
+        max-height: 70%;
+    }
+    
+    #magnifiedImage {
+        max-height: 100%;
+    }
+    
+    .close {
+        top: 5px;
+        right: 15px;
+        font-size: 30px;
+    }
+}

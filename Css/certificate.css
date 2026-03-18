@@ -1,0 +1,14 @@
+.certificate{
+    margin-bottom: 20px;
+}
+.certificate h2{
+    margin-bottom: 20px;
+}
+
+.certificate-container {
+    max-height: 300px;          /* limit visible height */
+    overflow-y: auto;           /* enable scroll */
+    scroll-behavior: smooth;    /* smooth scrolling */
+    padding: 10px;
+}
+

@@ -1,0 +1,45 @@
+    .social-container{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.social-icons{
+    display:flex;
+    gap:10px;
+    max-width:0;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.social-container.active .social-icons{
+    max-width:200px;
+}
+
+.social-icons img{
+    width:24px;
+}
+#socialToggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px;
+    height: 32px;
+    line-height: 32px;
+    background: #f3f4f6;      /* soft gray background */
+    color: #1f2937;           /* dark text color */
+    border: none;             /* no default border */
+    border-radius: 8px;       /* rounded corners */
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#socialToggle:hover {
+    background: #e5e7eb;      /* slightly darker on hover */
+    transform: translateY(-2px);
+}
+
+#socialToggle i {
+    font-size: 14px;           /* if you add an icon */
+}
